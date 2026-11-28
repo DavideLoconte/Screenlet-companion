@@ -1,10 +1,10 @@
 #!/bin/sh
-# Build the companion app (android/) in the Dockerfile.android container:
-# JDK, Android SDK and Gradle never touch the host. Gradle's caches stay in
-# the screenlet-android-gradle volume (or the folder SCREENLET_GRADLE_CACHE, an
-# absolute path: CI caches it). SCREENLET_IMAGE_BUILT=1: the container image is
-# there already (CI builds it with its layers cached). Arguments are Gradle tasks
-# (default: assembleDebug); the APK lands in android/app/build/outputs/apk.
+# Build the companion app in the Dockerfile.android container: JDK, Android
+# SDK and Gradle never touch the host. Gradle's caches stay in the
+# screenlet-android-gradle volume (or the folder SCREENLET_GRADLE_CACHE, an
+# absolute path). SCREENLET_IMAGE_BUILT=1: the container image is there
+# already. Arguments are Gradle tasks (default: assembleDebug); the APK lands
+# in app/build/outputs/apk.
 # For a signed release (assembleRelease), set SCREENLET_KEYSTORE (a path on
 # the host), SCREENLET_KEYSTORE_PASSWORD and optionally SCREENLET_KEY_ALIAS.
 set -e

@@ -1,6 +1,6 @@
-# Build environment for the Screenlet companion : JDK, Android SDK and
+# Build environment for the Screenlet companion: JDK, Android SDK and
 # Gradle stay in this image, nothing on the host. Used locally
-# (tools/android-docker.sh) and by GitHub Actions.
+# (tools/android-docker.sh); GitHub Actions builds on the runner instead.
 FROM ubuntu:24.04
 
 ENV DEBIAN_FRONTEND=noninteractive
